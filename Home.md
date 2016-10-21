@@ -72,8 +72,8 @@ mkdir ./output_xml (only the first time)
 ```
 
 Edit root_to_xml.py:
+```
 fileName=[Input file]
 name_of_xml=[Output xml file]
 rw_ntuple( 0, NUMBER_OF_EVENTS, infile, out_tree_emu, out_tree_mp7 )
-
-
+```
