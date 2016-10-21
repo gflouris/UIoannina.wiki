@@ -62,7 +62,7 @@ Kill Jobs:
 
 Crab3 Tutorial: https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookCRAB3Tutorial
 
-#Create XMLs for validation
+#Create XML files for fw validation
 Produce the ntuple from particle gun.
 
 ```
