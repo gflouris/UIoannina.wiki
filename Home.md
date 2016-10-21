@@ -46,7 +46,7 @@ Init proxy:
 
 Source crab3 script:
 
-``CRAB3``
+``source /cvmfs/cms.cern.ch/crab3/crab.sh``
 
 Submit:
 
