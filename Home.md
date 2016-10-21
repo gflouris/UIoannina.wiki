@@ -62,3 +62,18 @@ Kill Jobs:
 
 Crab3 Tutorial: https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookCRAB3Tutorial
 
+#Create XMLs for validation
+Produce the ntuple from particle gun.
+
+```
+cd UIoannina/TrUpS/macros/root_to_xml/
+mkdir ./output_xml (only the first time)
+./root_to_xml.py
+```
+
+Edit root_to_xml.py:
+fileName=[Input file]
+name_of_xml=[Output xml file]
+rw_ntuple( 0, NUMBER_OF_EVENTS, infile, out_tree_emu, out_tree_mp7 )
+
+
